@@ -82,18 +82,29 @@
 .milestones th {
   color: var(--text);
   background: var(--nav-bg);
-  border-bottom: 2px solid var(--link);
-  font-weight: 700;
-}
-
-.schedule th {
   border-bottom: 0;
+  font-weight: 700;
 }
 
 .milestones th:last-child,
 .milestones td:last-child {
   width: 12rem;
   white-space: nowrap;
+}
+
+.milestone-details {
+  width: auto;
+  margin-top: 0.5em;
+  margin-inline-start: 1em;
+}
+
+.milestone-details th {
+  font-weight: normal;
+}
+
+.milestone-details th:last-child,
+.milestone-details td:last-child {
+  width: auto;
 }
 
 .schedule th:first-child,
